@@ -1,0 +1,98 @@
+:root{color-scheme:light;--lilac:#d9d8e2;--ink:#10121c;--cobalt:#1450c8;--yellow:#ffd21f;--navy:#171a6b;--mute:#4b4d5c;--rule:#d5d4de}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:65px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:"Familjen Grotesk",Figtree,sans-serif;line-height:1.05;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:23px;line-height:1.15}
+p{margin:0}a{color:inherit;text-underline-offset:3px}
+ul,ol,dl,dd{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px}
+.band,.nav,.hero{padding-inline:max(5vw,18px,calc((100vw - 1240px)/2))}
+.band{padding-block:clamp(56px,8vw,110px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:2px solid var(--cobalt);border-radius:8px;background:var(--cobalt);color:#fff;font:600 16px Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.line{background:none;color:var(--ink);border-color:var(--ink)}
+.nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:66px;background:var(--lilac)}
+.nav nav{display:flex;align-items:center;gap:26px}.nav a{text-decoration:none;font-weight:600}.nav nav a:not(.btn):hover{text-decoration:underline}
+.name{font:700 20px "Familjen Grotesk",sans-serif}.nav .btn{min-height:42px;padding:0 16px}
+
+.hero{background:var(--lilac);display:grid;grid-template-columns:1.05fr 1fr;gap:3vw;align-items:end;min-height:min(780px,calc(100vh - 66px));overflow:hidden}
+.say{align-self:center;padding-block:40px}
+h1{font-size:clamp(52px,8.6vw,124px);line-height:.92;letter-spacing:-.045em}
+.lead{font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:33em;margin:26px 0}
+.row{display:flex;flex-wrap:wrap;gap:12px}.where{margin-top:20px;color:#3b3d4b}
+.me{justify-self:center;width:auto;max-height:min(740px,calc(100vh - 90px));align-self:end;background:linear-gradient(#0000 24%,var(--yellow) 24%)}
+
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 30px;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font:600 16px Figtree,sans-serif;cursor:pointer}
+.chips button:hover{background:var(--lilac)}.chips [aria-pressed=true]{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.count{min-height:26px;margin:14px 0 10px;color:var(--mute)}
+.jobs>li{display:grid;grid-template-columns:200px 1fr;gap:10px 40px;padding:30px 0;border-top:1.5px solid var(--ink);transition:opacity .25s}
+.jobs>li.off{opacity:.28}.when{font:700 20px/1.2 "Familjen Grotesk",sans-serif;color:var(--cobalt)}
+.jobs h3{font-size:clamp(23px,2.4vw,30px)}.co{color:var(--mute);margin:5px 0 14px}
+.jobs ul{max-width:70ch}.jobs ul li{position:relative;padding:0 0 7px 20px}.jobs ul li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--cobalt)}
+.mine{display:none;padding:22px 24px;background:var(--lilac);border-radius:10px}.mine.on{display:block}.mine p{margin-top:6px}
+
+.rv{background:var(--yellow);display:grid;grid-template-columns:1fr 1.05fr;gap:40px 5vw;align-items:start}
+.rvtext{display:grid;gap:24px}.rvtext img{width:150px;border-radius:12px;border:3px solid var(--navy)}
+.rvtext p{margin-top:16px;max-width:60ch}.rv h2{color:var(--navy)}
+.demo{background:var(--navy);color:#fff;border-radius:16px;padding:clamp(18px,2.4vw,32px)}
+.posts{display:grid;grid-template-columns:1fr 44px 1.1fr;align-items:center;margin:20px 0 14px}
+.phone{background:#fff;color:var(--ink);border-radius:18px;padding:0 14px 16px;overflow:hidden;align-self:stretch;min-height:350px}
+.bar{background:#2a2fa0;color:#fff;font-weight:700;font-size:15px;margin:0 -14px 14px;padding:12px 14px}
+.phone label{display:block;font-size:14px;font-weight:600;margin:10px 0 4px}
+select{width:100%;min-height:46px;border:1.5px solid #8b8ca0;border-radius:8px;background:#fff;color:var(--ink);font:16px Figtree,sans-serif;padding:0 8px}
+.phone .btn{width:100%;margin-top:16px}.move{width:100%;min-height:44px;margin-top:6px;border:0;background:none;color:var(--cobalt);font:600 15px Figtree,sans-serif;text-decoration:underline;cursor:pointer}
+.wire{height:4px;background:#5c60c8;position:relative}.wire i{position:absolute;left:0;top:-5px;width:14px;height:14px;border-radius:50%;background:var(--yellow);opacity:0}
+.wire.go i{animation:go .6s ease-in}@keyframes go{0%{opacity:1;left:0}99%{opacity:1;left:calc(100% - 14px)}100%{opacity:0}}
+.feed li{padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.35}.feed li b{display:block;font-size:16px}
+.feed .warn{background:#ffe9e6;margin-inline:-14px;padding-inline:14px}.feed .warn em{display:block;font-style:normal;font-weight:700;color:#b3190b}
+.small{font-size:14px;opacity:.85}
+.facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,auto) minmax(260px,1.3fr);gap:24px 40px;align-items:center;border-top:3px solid var(--navy);padding-top:28px}
+.facts dl{display:contents}.facts dt{font:700 clamp(32px,4vw,54px)/1 "Familjen Grotesk",sans-serif;letter-spacing:-.03em;color:var(--navy)}
+.news{display:flex;gap:16px;align-items:center}.news button{flex:none;width:112px;height:128px;padding:0;border:3px solid #fff;overflow:hidden;cursor:zoom-in;transform:rotate(-3deg);box-shadow:4px 5px 0 #0002}.news p{font-size:15px}
+
+.posters{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.posters a{display:flex;flex-direction:column;justify-content:end;aspect-ratio:3/4.3;padding:18px;border-radius:12px;background:#111 center/cover no-repeat;color:#fff;text-decoration:none;position:relative;overflow:hidden;transition:transform .25s}
+.posters a::before{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(#0000,#000c 55%,#000e)}.posters a>*{position:relative}.posters a:hover{transform:translateY(-6px)}
+.posters b{font:700 27px/1.1 "Familjen Grotesk",sans-serif}.posters span{font-size:15px;line-height:1.35;margin-top:4px}
+.sub{margin:60px 0 18px;font-size:30px}
+.old{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 14px}
+.old button{display:block;width:100%;padding:0;border:0;background:none;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.old i{display:block;position:relative;aspect-ratio:2/1;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:#fff}.old img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:transform .25s}.old button:hover img{transform:scale(1.05)}
+.old b{display:block;margin-top:10px}.old span{font-size:15px;line-height:1.35;color:var(--mute);display:block}
+
+.more{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}.more li{border-top:1.5px solid var(--ink);padding-top:12px}.more b,.more span{display:block}.more span{font-size:15px;line-height:1.4;color:var(--mute)}
+.strong{margin-top:26px;font-size:clamp(18px,1.8vw,23px);line-height:1.4;max-width:46em}
+.blue{background:var(--cobalt);color:#fff}.blue :focus-visible{outline-color:#fff}
+.skills{margin-top:30px}.skills div{display:grid;grid-template-columns:minmax(170px,1fr) 3fr;gap:4px 40px;padding:18px 0;border-top:1.5px solid #ffffff80}
+.skills dt{font:700 21px/1.25 "Familjen Grotesk",sans-serif}.skills dd{font-size:clamp(18px,1.8vw,23px);line-height:1.4}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:50px 6vw}.gap{margin-top:54px}
+.list{margin-top:20px}.list li{border-top:1.5px solid var(--ink);padding:14px 0}.list b,.list span{display:block}.list span{color:var(--mute);font-size:16px}
+.certs a{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.certs span{flex:none}.certs a:hover b{color:var(--cobalt)}
+.foot{background:var(--ink);color:#fff}.foot :focus-visible{outline-color:#fff}
+.mail{display:inline-block;margin:20px 0 26px;font:700 clamp(22px,5vw,62px)/1.1 "Familjen Grotesk",sans-serif;letter-spacing:-.03em;color:var(--yellow);overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:6px 26px}.links a{display:inline-flex;align-items:center;min-height:44px}
+dialog{width:min(940px,94vw);max-height:90vh;border:0;border-radius:14px;padding:22px;color:var(--ink);overflow:auto}dialog::backdrop{background:#10121ccc}
+.boxh{display:flex;justify-content:space-between;align-items:center;gap:16px}.boxh button{min-height:44px;padding:0 18px;border:1.5px solid var(--ink);border-radius:8px;background:none;color:inherit;font:600 16px Figtree,sans-serif;cursor:pointer}
+#boxp{margin:10px 0 18px;max-width:65ch}#boxi{display:flex;flex-wrap:wrap;gap:12px}#boxi img{width:calc(25% - 9px);border:1px solid var(--rule);border-radius:8px;align-self:start}#boxi.one img{width:100%}
+
+@media(max-width:1000px){.rv{grid-template-columns:1fr}.posters,.old,.more{grid-template-columns:1fr 1fr}.posters a{aspect-ratio:1/1.1}.facts{grid-template-columns:repeat(3,1fr)}.news{grid-column:1/-1}}
+@media(max-width:680px){.name{font-size:18px;white-space:nowrap}
+.nav nav{gap:12px}.nav{gap:8px}.nav .btn{padding:0 12px}.nav nav a:not(.btn){display:inline-flex;align-items:center;min-height:44px}.nav nav a[href="#roadvigil"],.nav nav a[href="#skills"]{display:none}
+.hero{grid-template-columns:1fr;gap:0;min-height:0}.say{padding:34px 0 10px}.me{max-height:430px}h1{font-size:clamp(52px,17vw,84px)}
+.jobs>li{grid-template-columns:1fr}.two{grid-template-columns:1fr}.skills div{grid-template-columns:1fr}
+.posts{grid-template-columns:1fr}.phone{min-height:0}.feed{min-height:230px}.wire{width:4px;height:34px;justify-self:center}.wire i{left:-5px!important}@keyframes go{0%{opacity:1;top:0}99%{opacity:1;top:20px}100%{opacity:0}}
+.facts{grid-template-columns:1fr 1fr;gap:22px}#boxi img{width:calc(50% - 6px)}
+.posters a{padding:13px;aspect-ratio:3/4.6}.posters b{font-size:22px}.posters span{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.paper{display:none}
+@media print{@page{size:A4;margin:12mm 14mm}body{font-size:10pt;line-height:1.35}
+.nav,.me,.row,.chips,.count,.mine,.head p,.demo,.news,.posters a::before,.skip,dialog,.old i{display:none!important}
+.band,.hero{padding:0 0 7pt;background:none!important;color:#000}.hero,.rv{display:block;min-height:0}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 20pt;break-inside:avoid}.say{padding:0}h1{font-size:30pt}h2{font-size:17pt!important;color:#000!important;margin-top:8pt}h3,.jobs h3{font-size:12.5pt}.lead{max-width:none;font-size:11pt;margin:6pt 0}.apps3,.band .sub{font-size:12.5pt;margin:8pt 0 2pt}h2,h3{break-after:avoid}.paper{display:block;margin-top:3pt}.foot{display:none}.where{margin:0;color:#000}.head{margin:0 0 4pt}.co{margin:1pt 0 4pt;color:#000}
+.jobs>li{grid-template-columns:90pt 1fr;padding:6pt 0;opacity:1!important}.jobs>li,.list li,.skills div{break-inside:avoid}.when{font-size:10pt;color:#000;white-space:nowrap}.jobs ul li{padding-bottom:2pt}
+.rvtext{display:block}.rvtext img{display:none}.rvtext p{margin-top:3pt;max-width:none}.facts{display:none}
+.posters{display:grid;grid-template-columns:1fr 1fr;gap:1pt 14pt}.old{display:grid;grid-template-columns:1fr 1fr;gap:1pt 14pt}.old span{font-size:10pt}.posters a{display:block;aspect-ratio:auto;background:none!important;color:#000;padding:0}.posters b,.posters span{font:inherit}.posters b,.old b{font-weight:700;display:inline;margin:0}.posters span::before,.old span::before{content:": "}.old span{display:inline;color:#000}
+.more{gap:1pt 14pt;margin-top:1pt;grid-template-columns:1fr 1fr}.more li{border:0;padding:0}.more b,.more span{display:inline}.more span{font-size:10pt;color:#000}.more span::before{content:": "}.strong{font-size:10pt;margin-top:3pt;max-width:none}.skills{margin:0}.skills div{grid-template-columns:150pt 1fr;padding:1.5pt 0;border:0}.skills dt,.skills dd{font-size:10pt;line-height:1.3}.list{margin:0}.list li{border:0;padding:3pt 0}.list span{font-size:10pt;color:#000}.gap{margin-top:10pt}.mail{font-size:12pt;color:#000;margin:3pt 0}.links a{min-height:0}}
