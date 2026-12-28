@@ -22,7 +22,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 h1{font-size:clamp(52px,8.6vw,124px);line-height:.92;letter-spacing:-.045em}
 .lead{font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:33em;margin:26px 0}
 .row{display:flex;flex-wrap:wrap;gap:12px}.where{margin-top:20px;color:#3b3d4b}
-.me{justify-self:center;width:auto;max-height:min(740px,calc(100vh - 90px));align-self:end;background:linear-gradient(#0000 24%,var(--yellow) 24%)}
+.me{justify-self:center;width:auto;max-height:min(740px,calc(100vh - 90px));align-self:end}
 
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 30px;margin-bottom:26px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
